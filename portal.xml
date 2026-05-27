@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <Portal>
+    <CampusName>State College of Technology</CampusName>
+    <Dean>Prof. Alexander Ivanov</Dean>
+    <Building>Main Academic Building, Block A</Building>
+    <Phone>+7 (495) 123-45-67</Phone>
+  </Portal>
+</configuration>

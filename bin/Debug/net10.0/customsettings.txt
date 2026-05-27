@@ -1,0 +1,10 @@
+Custom:AppName
+CampusHub Custom Provider Demo
+Custom:Version
+1.0.0
+Custom:Author
+Configuration Lab
+Custom:Description
+This value was loaded by the custom TextConfigurationProvider
+Custom:BuildDate
+2024-05-27
